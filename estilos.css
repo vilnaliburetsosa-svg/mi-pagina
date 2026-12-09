@@ -1,13 +1,13 @@
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  color: #1e2a32;
-  background-color: #f7fbfc;
+  color: #999999;
+  background-color: #800000;
 }
 
 header {
   background-color: #0b758;
-  color: #fffffd;
+  color: #000000;
   text-align: center;
   padding: 24px 16px;
 }
@@ -28,7 +28,7 @@ img {
 }
 
 h2 {
-  color: #0b75889;
+  color: #9E4129;
 }
 
 footer {
